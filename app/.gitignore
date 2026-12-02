@@ -1,0 +1,18 @@
+# Build & Gradle files
+.gradle/
+build/
+*/build/
+*.apk
+*.aab
+
+# Local & IDE settings
+local.properties
+.idea/
+*.iml
+
+# Signing keys & large AI models
+*.jks
+*.keystore
+*.onnx
+*.litertlm
+*.bin

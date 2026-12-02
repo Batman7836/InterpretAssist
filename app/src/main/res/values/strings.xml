@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">InterpretAssist</string>
+    <string name="interpreter_title">InterpretAssist</string>
+    <string name="source_transcript_label">Source Transcript</string>
+    <string name="translation_label">Live Translation</string>
+    <string name="hold_to_record">Hold to Record</string>
+    <string name="recording_release">Release to Translate</string>
+    <string name="start_turn">Start Turn</string>
+    <string name="stop_turn">Stop Turn</string>
+    <string name="swap_languages">Swap Languages</string>
+    <string name="cloud_polish">Cloud Polish</string>
+    <string name="next_turn_clear">Next / Clear</string>
+    <string name="glossary_title">Custom Glossary</string>
+    <string name="models_title">Model Manager</string>
+    <string name="settings_title">Audio &amp; Settings</string>
+    <string name="mic_permission_rationale">Microphone permission is required for consecutive speech transcription.</string>
+</resources>

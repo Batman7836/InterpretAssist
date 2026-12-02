@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369469870990",
+    "project_id": "com-example-interpretass-a184c",
+    "storage_bucket": "com-example-interpretass-a184c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369469870990:android:36449fe4fa798590ed4adf",
+        "android_client_info": {
+          "package_name": "com.example.interpretassist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkfnXdEpcyrng4u0no2HfV4ZH1dk2Nq9c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
